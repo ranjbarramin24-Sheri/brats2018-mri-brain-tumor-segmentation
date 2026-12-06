@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The evaluated MRI-only whole-tumor reconstruction on 285 BraTS 2018 patients.">
+<title>Reproduction help | BraTS 2018 MRI</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#content">Skip to results</a>
+<nav class="nav" aria-label="Primary"><div class="wrap"><a class="brand" href="index.html">BraTS 2018 MRI</a><div class="navlinks"><a href="index.html">Results</a><a href="index.html#pipeline">Pipeline</a><a href="index.html#examples">Case review</a></div></div></nav>
+<main id="content"><article class="section"><div class="wrap help"><h1>Reproduction help</h1>
+<h2>Get BraTS 2018</h2><p>Request the labeled training release and keep the original HGG and LGG case directories under a common root. Each of the 285 cases has T1, contrast-enhanced T1, T2, FLAIR, and a segmentation reference.</p><div class="links"><a href="https://www.med.upenn.edu/cbica/brats2018/registration.html">CBICA data access</a><a href="https://www.med.upenn.edu/cbica/brats2018/data.html">Dataset description</a></div>
+<h2>Replay and evaluate</h2><p>From the source folder and with the native mask and replay exports available, run the following commands. The scorer includes all test patients and whole-tumor reference labels 1, 2 and 4.</p>
+<pre><code>python -m pip install -r requirements.txt
+python evaluate.py --masks masks
+python replay.py --recipe replay --output replayed-masks
+python evaluate.py --masks replayed-masks --data /path/to/BraTS2018 --expected docs/assets/five-fold.csv</code></pre>
+<p>The replay reconstructs the archived 285 predictions from the sealed protected CNN-derived masks and their MRI-only additions and removals. Each recomposed mask is checked against its binary signature. Full candidate generation and training use the original prepared caches described in the code archive.</p>
+<h2>Read the five metrics</h2><p>Dice, precision and recall at pixel level use TP, FP and FN from the native mask. Object precision counts predicted regions with reference overlap. Object recall counts reference regions with prediction overlap. One shared pixel qualifies. Enclosed islands count with the outer region on each side, while separate external regions count separately.</p>
+<p>Compute each metric from the fold’s confusion counts and then average the five fold values. The object counts have separate prediction-side and reference-side hit totals, so an ordinary pixel confusion matrix cannot substitute for them.</p>
+<div class="links"><a href="index.html#folds">Fold counts</a><a href="assets/cnn-training-epochs.csv" download>CUDA training log</a></div></div></article><section class="section"><div class="wrap"><h2>Files</h2><div class="links"><a href="downloads/source-and-help.zip" download>Research source</a><a href="downloads/native-predictions.zip" download>285 final NIfTI masks</a><a href="downloads/mri-only-frozen-replay.zip" download>MRI-only replay inputs</a></div></div></section></main>
+<footer class="footer"><div class="wrap"><h2>Sources</h2><ul>
+<li>Ranjbarzadeh et al., <i>Computers in Biology and Medicine</i> (2024). <a href="https://doi.org/10.1016/j.compbiomed.2023.107723">Published method</a></li>
+<li>Menze et al., the BraTS benchmark. <a href="https://doi.org/10.1109/TMI.2014.2377694">Paper</a></li>
+<li>Bakas et al., TCGA glioma MRI with expert labels. <a href="https://doi.org/10.1038/sdata.2017.117">Paper</a></li>
+</ul></div></footer></body></html>

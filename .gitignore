@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.nii
+*.nii.gz
+*.npz
+*.pkl
+*.joblib
+data/
+runs/
+recount/
+*complete.zip
