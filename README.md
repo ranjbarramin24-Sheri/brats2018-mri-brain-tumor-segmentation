@@ -22,3 +22,7 @@ The published experiment and this reconstructed variant have different provenanc
 - [Research code and help](docs/downloads/source-and-help.zip)
 - [All 285 final binary predictions](docs/downloads/native-predictions.zip)
 - [MRI-only inputs for exact mask replay](docs/downloads/mri-only-frozen-replay.zip)
+
+## Inspect the implementation and test outputs
+
+[Figure 7 CNN source](figure7_cnn.py) · [Layer structure and checkpoint parity](MODEL.md) · [Held-out test atlas and 40 image plates](test-results/README.md)

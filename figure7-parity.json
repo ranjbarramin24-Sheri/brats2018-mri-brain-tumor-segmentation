@@ -1,0 +1,66 @@
+{
+  "implementation": "Figure7CNN",
+  "feature_ids": [
+    1,
+    2,
+    4,
+    11,
+    14,
+    15,
+    16,
+    17
+  ],
+  "probe_feature_values": "64 deterministic numerical rows per actual archived fold checkpoint",
+  "checks": [
+    {
+      "fold": 1,
+      "original_checkpoint_sha256": "637141a57b411117bbf521d7897a815062c0729286c05bfcafd7689ee36eae31",
+      "feature_probe_rows": 64,
+      "logit_shape": [
+        64,
+        2
+      ],
+      "bitwise_equal_cpu_logits": true
+    },
+    {
+      "fold": 2,
+      "original_checkpoint_sha256": "a2d88dac843f9108b8e66ba242189382ed3f4159bb7331bbe3fcdc71b5194a0a",
+      "feature_probe_rows": 64,
+      "logit_shape": [
+        64,
+        2
+      ],
+      "bitwise_equal_cpu_logits": true
+    },
+    {
+      "fold": 3,
+      "original_checkpoint_sha256": "c0fd8b72fc8052c4af2eb156e88877c57605b5a243de10488fbcaaf597578d49",
+      "feature_probe_rows": 64,
+      "logit_shape": [
+        64,
+        2
+      ],
+      "bitwise_equal_cpu_logits": true
+    },
+    {
+      "fold": 4,
+      "original_checkpoint_sha256": "e4000fd8e354af99d95fb260b98cb9f41553e5fc0bfd7e963dd6449229a66196",
+      "feature_probe_rows": 64,
+      "logit_shape": [
+        64,
+        2
+      ],
+      "bitwise_equal_cpu_logits": true
+    },
+    {
+      "fold": 5,
+      "original_checkpoint_sha256": "30730d34ea8f2f46ded621054973bebd78abbc202ca24f1d7e3037d4036d89e4",
+      "feature_probe_rows": 64,
+      "logit_shape": [
+        64,
+        2
+      ],
+      "bitwise_equal_cpu_logits": true
+    }
+  ]
+}
