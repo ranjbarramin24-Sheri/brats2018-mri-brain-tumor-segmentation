@@ -18,3 +18,7 @@ The channel-axis concatenation produces 80 × 5. Flatten to 400, apply dropout 0
 The eight input IDs are 1 dissimilarity, 2 homogeneity, 4 variance, 11 eccentricity, 14 area, 15 FLAIR/T1 overlap, 16 FLAIR/T1ce overlap and 17 FLAIR/T2 overlap. The original workspace implementation is `full40_cnn.py`, class `Figure7CNN`, which inherits the channel layout from `object_cnn.py`. This class is the CNN component of the MRI-only pipeline. The selected final masks also use the MRI contour, region filter and axial recovery stages.
 
 The original fold checkpoint files are linked in this repository. [Fold checkpoints](checkpoints) [40-epoch training logs](docs/assets/cnn-training-epochs.csv) · [Full method and review cohort](README.md)
+
+## Feature selection and tuned CNN settings
+
+The published method used Improved Chimp Optimization Algorithm (IChOA) to search feature subsets, with an SVM evaluating each candidate subset. This release begins after that search and fixes the eight feature IDs from Table 4, row 10: **1, 2, 4, 11, 14, 15, 16, and 17**. The IChOA feature search and its SVM evaluator are outside the released pipeline. The two-branch CNN uses the published tuned learning rate of 0.001, Adam, batch size 1,000, and dropout 0.20. Its released weights were retrained for 40 GPU epochs in each fold. Table 3 of the original report lists 50 epochs. [Original study](https://doi.org/10.1016/j.compbiomed.2023.107723)

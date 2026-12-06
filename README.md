@@ -1,5 +1,7 @@
 # BraTS 2018 MRI-only whole-tumor segmentation
 
+[Test image gallery](test-results/README.md) · [CNN source](figure7_cnn.py) · [Model and feature provenance](MODEL.md)
+
 An evaluated reconstruction of the two-branch Figure 7 CNN with eight object features. The selected model adds MRI-only contour and object filtering, multi-slice shape recovery, and closed axial hole filling.
 
 | Metric | Mean across five held-out folds |
@@ -16,13 +18,6 @@ The evaluation covers 285 BraTS 2018 patients and 44,175 native axial slices. Th
 
 The published experiment and this reconstructed variant have different provenance. The cohort was reused while selecting the reconstructed variant. For sources and formal citations, see the results page. [Original paper](https://doi.org/10.1016/j.compbiomed.2023.107723)
 
-
-## Downloads
-
-- [Research code and help](docs/downloads/source-and-help.zip)
-- [All 285 final binary predictions](docs/downloads/native-predictions.zip)
-- [MRI-only inputs for exact mask replay](docs/downloads/mri-only-frozen-replay.zip)
-
 ## Inspect the implementation and test outputs
 
-[Figure 7 CNN source](figure7_cnn.py) · [Layer structure and checkpoint parity](MODEL.md) · [Held-out test atlas and 40 image plates](test-results/README.md)
+[Figure 7 CNN source](figure7_cnn.py) · [Layer structure and checkpoint parity](MODEL.md) · [40 JPEG test examples](test-results/README.md)
