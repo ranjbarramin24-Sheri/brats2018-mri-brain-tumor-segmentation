@@ -17,7 +17,3 @@ The evaluation covers 285 BraTS 2018 patients and 44,175 native axial slices. Th
 `evaluate.py` checks the native masks and recomputes the metrics from the official reference. `replay.py` rebuilds the exact final masks from the released MRI-only evidence. The original acquisition and reference images are provided by the official dataset. [Request BraTS 2018](https://www.med.upenn.edu/cbica/brats2018/registration.html)
 
 The published experiment and this reconstructed variant have different provenance. The cohort was reused while selecting the reconstructed variant. For sources and formal citations, see the results page. [Original paper](https://doi.org/10.1016/j.compbiomed.2023.107723)
-
-## Inspect the implementation and test outputs
-
-[Figure 7 CNN source](figure7_cnn.py) · [Layer structure and checkpoint parity](MODEL.md) · [40 JPEG test examples](test-results/README.md)
