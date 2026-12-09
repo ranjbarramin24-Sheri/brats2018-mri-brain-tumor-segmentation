@@ -1,0 +1,81 @@
+method,fold,model,updates,seconds,cases
+"SegNet Max DT, full training schedule",fold-1,training-flair,92160,7263.3896765005775,200
+"SegNet Max DT, full training schedule",fold-1,training-t1,92160,7208.127758199698,200
+"SegNet Max DT, full training schedule",fold-1,training-t1ce,92160,7105.108181999298,200
+"SegNet Max DT, full training schedule",fold-1,training-t2,92160,7100.165375899873,200
+"SegNet Max DT, full training schedule",fold-2,training-flair,92240,7106.481197300367,200
+"SegNet Max DT, full training schedule",fold-2,training-t1,92240,7113.775293699233,200
+"SegNet Max DT, full training schedule",fold-2,training-t1ce,92240,7104.659945400781,200
+"SegNet Max DT, full training schedule",fold-2,training-t2,92240,7105.203431899776,200
+"SegNet Max DT, full training schedule",fold-3,training-flair,92160,7102.999040399911,200
+"SegNet Max DT, full training schedule",fold-3,training-t1,92160,7103.876260799472,200
+"SegNet Max DT, full training schedule",fold-3,training-t1ce,92160,7092.8950317999115,200
+"SegNet Max DT, full training schedule",fold-3,training-t2,92160,7097.559299099841,200
+"SegNet Max DT, full training schedule",fold-4,training-flair,92240,7113.549871300231,200
+"SegNet Max DT, full training schedule",fold-4,training-t1,92240,7104.772177300416,200
+"SegNet Max DT, full training schedule",fold-4,training-t1ce,92240,7105.171221999568,200
+"SegNet Max DT, full training schedule",fold-4,training-t2,92240,7115.008368899813,200
+"SegNet Max DT, full training schedule",fold-5,training-flair,92000,7365.213163100416,200
+"SegNet Max DT, full training schedule",fold-5,training-t1,92000,7174.356088700471,200
+"SegNet Max DT, full training schedule",fold-5,training-t1ce,92000,7092.250650500297,200
+"SegNet Max DT, full training schedule",fold-5,training-t2,92000,7085.299549699761,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-core-axial,30000,1127.8755719000474,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-core-coronal,30000,1218.095543699921,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-core-sagittal,30000,1142.124095300096,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-enhancing-axial,30000,876.1477030999959,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-enhancing-coronal,30000,912.5373447999591,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-enhancing-sagittal,30000,872.1590109000681,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-whole-axial,30000,2094.6729887000984,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-whole-coronal,30000,2091.039656399982,200
+"Wang WNet / TNet / ENet, full training schedule",fold-1,training-whole-sagittal,30000,2104.053951100097,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-core-axial,30000,1123.5165926000336,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-core-coronal,30000,1216.881441699923,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-core-sagittal,30000,1144.286732800072,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-enhancing-axial,30000,873.580736599979,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-enhancing-coronal,30000,914.0315788000589,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-enhancing-sagittal,30000,875.8999296999536,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-whole-axial,30000,2198.2474457999924,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-whole-coronal,30000,2179.4375552999554,200
+"Wang WNet / TNet / ENet, full training schedule",fold-2,training-whole-sagittal,30000,2183.1282361000776,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-core-axial,30000,1143.4560319000157,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-core-coronal,30000,1193.63062359998,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-core-sagittal,30000,1146.5451599999797,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-enhancing-axial,30000,863.1058199000545,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-enhancing-coronal,30000,900.2763552999822,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-enhancing-sagittal,30000,864.7223272999981,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-whole-axial,30000,2216.504540099995,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-whole-coronal,30000,2176.5277044000104,200
+"Wang WNet / TNet / ENet, full training schedule",fold-3,training-whole-sagittal,30000,2179.711184500018,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-core-axial,30000,1198.0602626999607,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-core-coronal,30000,1257.0121846999973,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-core-sagittal,30000,1209.7966959000332,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-enhancing-axial,30000,866.437868500012,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-enhancing-coronal,30000,905.0904109999537,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-enhancing-sagittal,30000,871.1216853000224,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-whole-axial,30000,2180.812294799951,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-whole-coronal,30000,2178.1254927000264,200
+"Wang WNet / TNet / ENet, full training schedule",fold-4,training-whole-sagittal,30000,2176.850140800001,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-core-axial,30000,1123.2615556000965,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-core-coronal,30000,1209.395828699926,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-core-sagittal,30000,1134.8801305999514,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-enhancing-axial,30000,860.9214760999894,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-enhancing-coronal,30000,902.3961605000077,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-enhancing-sagittal,30000,863.484370799968,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-whole-axial,30000,2192.7114403999876,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-whole-coronal,30000,2181.9307481999276,200
+"Wang WNet / TNet / ENet, full training schedule",fold-5,training-whole-sagittal,30000,2179.039513900061,200
+"Li improved FCN, independent reconstruction",fold-1,training-core,2500,212.592273199989,200
+"Li improved FCN, independent reconstruction",fold-1,training-enhancing,2500,218.0093056000769,200
+"Li improved FCN, independent reconstruction",fold-1,training-whole,2500,159.60136570013128,200
+"Li improved FCN, independent reconstruction",fold-2,training-core,2500,188.88520379998954,200
+"Li improved FCN, independent reconstruction",fold-2,training-enhancing,2500,218.9372196000768,200
+"Li improved FCN, independent reconstruction",fold-2,training-whole,2500,159.58658129989635,200
+"Li improved FCN, independent reconstruction",fold-3,training-core,2500,183.93836009997176,200
+"Li improved FCN, independent reconstruction",fold-3,training-enhancing,2500,201.55928620003397,200
+"Li improved FCN, independent reconstruction",fold-3,training-whole,2500,154.29691259976244,200
+"Li improved FCN, independent reconstruction",fold-4,training-core,2500,169.43444699980319,200
+"Li improved FCN, independent reconstruction",fold-4,training-enhancing,2500,220.74527079984546,200
+"Li improved FCN, independent reconstruction",fold-4,training-whole,2500,152.4453495001071,200
+"Li improved FCN, independent reconstruction",fold-5,training-core,2500,206.32754070020746,200
+"Li improved FCN, independent reconstruction",fold-5,training-enhancing,2500,197.85992240021005,200
+"Li improved FCN, independent reconstruction",fold-5,training-whole,2500,157.97450679994654,200

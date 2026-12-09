@@ -35,3 +35,7 @@ For objects, first group in-plane 8-connected parts. If an island is entirely en
 ## Inspect examples
 
 Patient Dice determines which cases are selected for the high and low groups. A high-case plate shows a relatively large reference-bearing slice with high Dice. A low-case plate shows the slice with the most false-positive plus false-negative pixels. The figures indicate which operation is shown and include the actual counts for that plane. The individual selection is for visual audit only. All patients and slices remain in the reported metrics. The `examples/masks/case-XX.npz` array names match the panels. The `enhanced_flair` field is an intensity image and `z_vote_count` is the number of modalities above the threshold at each pixel.
+
+## Comparator code and raw MRI timings
+
+The comparator guide includes the five-fold metrics and times, the case assignments, and commands for the independent article-based implementations. [Open the guide](benchmarks/README.md)

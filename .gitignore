@@ -9,3 +9,4 @@ data/
 runs/
 recount/
 *complete.zip
+/benchmark-runtime/

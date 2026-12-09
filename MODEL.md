@@ -21,4 +21,6 @@ The original fold checkpoint files are linked in this repository. [Fold checkpoi
 
 ## Feature selection and tuned CNN settings
 
-The published method used Improved Chimp Optimization Algorithm (IChOA) to search feature subsets, with an SVM evaluating each candidate subset. This release begins after that search and fixes the feature IDs **1, 2, 4, 11, 14, 15, 16, and 17** from Table 4, row 10. The IChOA feature search and its SVM evaluator are outside the released pipeline. The two-branch CNN uses the published tuned learning rate of 0.001, Adam, batch size 1,000, and dropout 0.20. Its released weights were retrained for 40 GPU epochs in each fold. Table 3 of the original report lists 50 epochs. [Original study](https://doi.org/10.1016/j.compbiomed.2023.107723)
+The published IChOA feature search used an SVM to evaluate candidate subsets. This reconstruction assumes that the best-performing subset reported in Table 4, row 10, provides the eight fixed inputs **1, 2, 4, 11, 14, 15, 16, and 17**. The benchmark starts from this subset. The search, SVM evaluation, and their feature-selection results are outside its scope. [Original study](https://doi.org/10.1016/j.compbiomed.2023.107723)
+
+The two-branch CNN uses the tuned configuration with Adam, a learning rate of 0.001, a batch size of 1,000, and dropout of 0.20. Each released checkpoint was retrained for 40 GPU epochs on its fitting fold. Table 3 of the original study lists 50 epochs. [Benchmark and timing details](benchmarks/README.md)
