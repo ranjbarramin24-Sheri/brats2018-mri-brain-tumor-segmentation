@@ -18,7 +18,7 @@ Each method was evaluated on the same 285 BraTS 2018 patients and five held-out 
 
 Full test time covers loading the original BraTS images, method-specific preprocessing, inference, postprocessing, and writing the final mask. Metric computation was timed separately. The Hu row covers the FLAIR mask stage. The saved model training time covers the CNN on eight prepared features.
 
-[Fold-by-fold results](benchmarks/folds/README.md) · [Code and reproducibility guide](benchmarks/README.md) · [Download summary CSV](benchmarks/results/summary.csv)
+[Method implementations and run instructions](benchmarks/README.md#implementations) · [Confusion matrices for all five methods](benchmarks/results/confusion-matrices.md) · [Fold-by-fold results](benchmarks/folds/README.md) · [Download summary CSV](benchmarks/results/summary.csv)
 
 ## Fixed feature subset and CNN settings
 

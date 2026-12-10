@@ -19,6 +19,8 @@ The eight input IDs are 1 dissimilarity, 2 homogeneity, 4 variance, 11 eccentric
 
 The original fold checkpoint files are linked in this repository. [Fold checkpoints](checkpoints) [40-epoch training logs](docs/assets/cnn-training-epochs.csv) · [Full method and review cohort](README.md)
 
+The public source includes the CNN, final mask replay, and evaluation. The complete raw MRI timing run also uses fold-specific ROI models, candidate and calibration artifacts, and the final refinement configuration retained in the research workspace. [Saved model confusion counts](benchmarks/results/confusion-matrices.md#saved-mri-only-model) · [Replay instructions](HELP.md)
+
 ## Feature selection and tuned CNN settings
 
 The published IChOA feature search used an SVM to evaluate candidate subsets. This reconstruction assumes that the best-performing subset reported in Table 4, row 10, provides the eight fixed inputs **1, 2, 4, 11, 14, 15, 16, and 17**. The benchmark starts from this subset. The search, SVM evaluation, and their feature-selection results are outside its scope. [Original study](https://doi.org/10.1016/j.compbiomed.2023.107723)

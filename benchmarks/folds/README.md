@@ -2,7 +2,7 @@
 
 Each fold contains 57 test patients. Each score is computed from all 8,835 native axial planes in that fold.
 
-[Patient assignments](assignments.json) · [Per-fold counts and timings](../results/per-fold.csv) · [Five-fold means](../../README.md#five-fold-comparison)
+[Patient assignments](assignments.json) · [Per-fold counts and timings](../results/per-fold.csv) · [Confusion matrices](../results/confusion-matrices.md) · [Five-fold means](../../README.md#five-fold-comparison)
 
 ## Fold 1
 

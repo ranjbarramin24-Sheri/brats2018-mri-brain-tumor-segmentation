@@ -6,6 +6,7 @@ The five methods use the same patient-level split of the 285 labeled BraTS 2018 
 - [Individual fold tables and patient assignments](folds/README.md)
 - [Five-fold summary CSV](results/summary.csv)
 - [Per-fold metrics, confusion counts, and timings](results/per-fold.csv)
+- [Pixel confusion matrices and object hit and miss counts](results/confusion-matrices.md) · [Download counts CSV](results/confusion-counts.csv)
 - [Comparator training-stage receipts](results/training-stages.csv) and [Figure 7 training log](../docs/assets/cnn-training-epochs.csv)
 
 ## Implementations
@@ -68,7 +69,7 @@ With trained checkpoints, sealed masks and fold metrics in place, run the raw-in
 python benchmarks/code/raw_test_timing.py --workers 4 --output benchmark-runtime/raw-mri-timing
 ```
 
-The published CSVs record the original benchmark. For the saved model's Figure 7 checkpoints and scoring or replay instructions, see the [root model guide](../MODEL.md) and [reproduction help](../HELP.md).
+The published CSVs record the original benchmark. The [common scorer](../evaluate.py) computes pixel and object counts from the final masks and references. Run `python benchmarks/code/export_confusion.py` to regenerate the confusion tables from the verified per-fold CSV. For the saved model's Figure 7 checkpoints and scoring or replay instructions, see the [root model guide](../MODEL.md) and [reproduction help](../HELP.md).
 
 ## Papers
 
